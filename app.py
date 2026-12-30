@@ -530,3 +530,20 @@ if 1 <= st.session_state.scene <= 4:
             ):
                 st.session_state.scene = 0
                 st.rerun()
+
+
+# Learner feedback section
+st.divider()
+
+st.subheader("📝 Help Us Improve Learn Without Confusion")
+
+st.write(
+    "Thank you for exploring our Python Variables lesson! "
+    "Your honest feedback will help us improve the learning experience."
+)
+
+st.link_button(
+    "❤️ Share Your Feedback",
+    "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAN__462u7xUNjQ1NzU3SExDQVpNTklKTVRZMDY3QVBZOS4u",
+    use_container_width=True
+)
