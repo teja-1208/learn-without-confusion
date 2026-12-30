@@ -64,3 +64,21 @@ for beginner testing.
 To create an affordable, beginner-friendly learning
 environment where people can learn without confusion,
 pressure, or fear of making mistakes.
+## 🌐 Try the Live Website
+
+Learn Without Confusion is now live!
+
+Explore our interactive Python Variables lesson,
+designed to make learning easier for beginners.
+
+👉 [Open Learn Without Confusion](https://learn-without-confusion-bc7lkca8bqjn7sury4wssr.streamlit.app/)
+
+## 📝 Share Your Feedback
+
+We are currently inviting beginners to test
+our first Python Variables lesson.
+
+Your honest feedback will help us improve the
+learning experience before adding more lessons.
+
+👉 [Give Your Feedback](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAN__462u7xUNjQ1NzU3SExDQVpNTklKTVRZMDY3QVBZOS4u)
